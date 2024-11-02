@@ -9,6 +9,8 @@ Added New Components
 - EmptyState 
 
 # 0.12.0 
+Added New Components
+
 - CustomStepper
 
 # 0.11.0 
